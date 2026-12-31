@@ -1,0 +1,16 @@
+﻿# 仅匹配完整文本。{n} 对应同序捕获，动态值直接保留。
+^BEST: ([0-9:.]+)$	最佳：{0}
+^<size=20>BEST</size>\n(<color=#[a-f0-9]+>[0-9:.]+</color>)$	<size=20>最佳</size>\n{0}
+^DEFEAT (\d+) ENEMIES$	消灭 {0} 个目标
+^(.+) \(Damaged\)$	{0}（受损）
+^(.+) \+ 1$	{0} + 1
+^(.+) has malfunctioned! Sending a crew in to repair!$	{0}发生故障！已派人抢修。
+^A (.+) has aborted landing!$	一架{0}已中止着舰！
+^A (.+) has been shot down in combat with the enemy!$	一架{0}在交战中被击落！
+^We've lost a (.+)$	损失一架{0}
+^(AIR|SUB|SUR|EWA|RES|FLG|AMP|CAS|SPE) mission queued\.$	{0} 任务已加入队列。
+^(AIR|SUB|SUR|EWA|RES|FLG|AMP|CAS|SPE) mission queued\. (.+)$	{0} 任务已加入队列。{1}
+^(AIR|SUB|SUR|EWA|RES|FLG|AMP|CAS|SPE) mission cancelled$	{0} 任务已取消
+^(AIR|SUB|SUR|EWA|RES|FLG|AMP|CAS|SPE) mission complete!$	{0} 任务完成！
+^Version ([0-9.]+)$	版本 {0}
+^Unlocked level group (\d+), unlocked level (\d+)$	已解锁第 {0} 海区第 {1} 关

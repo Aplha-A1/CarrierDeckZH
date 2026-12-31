@@ -1,0 +1,106 @@
+﻿# 作业、视角和保障
+DECK CAMERA	甲板视角
+DECK	甲板
+FREE	自由
+BACKUP	备用
+INBOUND MISSIONS	着舰队列
+READY TO LAND	准备着舰
+ABORT LANDING	中止着舰
+LAND	着舰
+LAUNCH	放飞
+QUEUE	加入队列
+TAXI	滑行
+REFUEL	加油
+CHANGE DECK	切换甲板
+REPAIR	维修
+REPAIR MALFUNCTION	排除故障
+UNLOAD ORDNANCE	卸弹
+UNLOAD ORDINANCE	卸弹
+UNLOAD ORDNANCE - UNLOAD ORDINANCE	卸弹
+Elevator	升降机
+Catapult	弹射器
+Parking Bay	停机位
+Requires fuel	需要加油
+Must unload cargo before launching	放飞前须卸货
+Cannot launch from here	此处无法放飞
+This catapult is blocked by another aircraft	其他飞机占用弹射器
+This catapult is broken	弹射器故障
+Already loaded	已挂载
+Cannot be loaded here	此处无法挂载
+Already fuelled	已加油
+Cannot be refuelled here	此处无法加油
+Not Damaged	未受损
+Cannot be repaired here	此处无法维修
+Not on an elevator	未停在升降机上
+No ordnance to unload	无弹药可卸
+Cannot be unloaded here	此处无法卸弹
+Selected object info	所选对象信息
+Selected object name	所选对象名称
+# 任务代号在紧凑图标上原样保留
+SUBMARINE	反潜
+SURFACE	对海
+AMPHIBIOUS	两栖作战
+CLOSE AIR SUPPORT	近距空中支援
+ELECTRONIC WARFARE	电子战
+FLEET LOGISTICS	后勤运输
+SEA RESCUE	海上救援
+SPEC OPS	特种作战
+ASP - AIR	ASP 对空
+ASU - SURFACE	ASU 对海
+SUB - SUBMARINE	SUB 反潜
+SUR - SURFACE	SUR 对海
+AMP - AMPHIBIOUS	AMP 两栖作战
+CAS - CLOSE AIR SUPPORT	CAS 近距空中支援
+EWA - ELECTRONIC WARFARE	EWA 电子战
+FLG - FLEET LOGISTICS	FLG 后勤运输
+RES - SEA RESCUE	RES 海上救援
+SPE - SPEC OPS	SPE 特种作战
+AIR Search	AIR 对空搜索
+AIR Intercept	AIR 对空截击
+SUR Search	SUR 对海搜索
+SUR Intercept	SUR 对海拦截
+SUB Search	SUB 搜潜
+SUB Intercept	SUB 反潜攻击
+# 原始机型
+F18 Hornet	F18“大黄蜂”
+S18 Super Hornet	S18“超级大黄蜂”
+C2 Greyhound	C2“灰狗”
+V22 Osprey	V22“鱼鹰”
+Chinook	“支奴干”
+Harrier	“鹞”
+Hawkeye	“鹰眼”
+Prowler	“徘徊者”
+Seahawk	“海鹰”
+Viking	“北欧海盗”
+Hornet	“大黄蜂”
+Super Hornet	“超级大黄蜂”
+Greyhound	“灰狗”
+Osprey	“鱼鹰”
+# 告警与行动条件
+LAUNCH BLOCKED	起飞位受阻
+INVALID LAUNCH	不符合放飞条件
+launch area blocked	起飞位受阻
+the launch area is blocked by another unit, move it before attempting again	起飞位已被占用，请先将占用该位置的单位移开。
+the current unit and loadout is not valid for the current mission, select another before attempting again	当前机型或挂载与任务不符，请重新选择。
+Three conditions have to be met for a valid launch:\n\nMission created in the Outbound box(either search or intercept)\nMission is the first Mission in the Outbound Box(front of queue)\nMission aircraft type and armaments(color) match the aircraft to launch\n\nLaunching must be done in sequence of queue	放飞须满足三个条件\n\n出动队列中已建立搜索或拦截任务。\n该任务排在出动队列首位。\n待飞机型和挂载（颜色）符合任务要求。\n\n请按出动队列的顺序放飞。
+All enemies defeated!	已消灭全部敌军！
+All missions completed!	全部任务完成！
+All enemies have been defeated! Complete all of your missions to continue.	已消灭全部敌军！完成剩余任务后即可继续。
+All missions completed! Park your aircraft to continue.	全部任务完成！请将飞机停入停机位后继续。
+There is not enough space in your outbound queue!	出动队列空位不足！
+There is not enough space in your outbound queue! You need two intercept missions to engage this enemy.	出动队列空位不足！拦截该目标需要安排两次拦截任务。
+The carrier has taken damage!	航母受损！
+The aircraft was shot down in combat!	飞机在交战中被击落！
+Aircraft required to leave the carrier.	需派机离舰。
+Cargo aircraft required to leave the carrier.	运输机需离舰。
+New aircraft on the way.	新机正在飞来。
+WAVE	波次
+WAVES	波次
+LEFT	剩余
+Tutorial completed!	训练完成！
+You failed to manage your deck properly.	甲板调度失误。
+You allowed the enemy to damage your carrier.	敌军突破防御，航母受损。
+You took too long to complete the tutorial.	未能在规定时间内完成训练。
+MISSION: Search for enemy cruiser battle group\n\nINTEL: Expect fast moving enemy surface vessels\n\nLOG: S3 Viking (medium range search aircraft for surface and sumarine threats)	任务：搜索敌巡洋舰编队\n\n情报：预计有敌方高速水面舰艇出没\n\n保障：S3“北欧海盗”（可中程搜索水面舰艇和潜艇）
+AIR	AIR 对空	InfoText
+LAUNCH	起飞	Label

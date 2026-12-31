@@ -1,0 +1,208 @@
+# 海区
+North Atlantic	北大西洋
+South Pacific	南太平洋
+South Atlantic	南大西洋
+Mediterranean	地中海
+Arctic	北冰洋
+Indian	印度洋
+South China	南海
+North Pacific	北太平洋
+# 战役简报
+North Atlantic 1	北大西洋 1
+Certification: Basic Training	资格训练·基础操作
+Fueling aircraft \n\nLaunching aircraft \n\nLanding aircraft	舰载机加油\n\n舰载机放飞\n\n舰载机着舰
+North Atlantic 2	北大西洋 2
+Certification: Search Missions	资格训练·搜索任务
+Arming aircraft \n\nSearch missions \n\nTime accelerator	舰载机挂弹\n\n搜索任务\n\n时间加速
+North Atlantic 3	北大西洋 3
+Certification: Cargo Supplies	资格训练·物资补给
+Cargo mission \n\nAircraft repair \n\nElevators	物资运输任务\n\n舰载机维修\n\n升降机操作
+North Atlantic 4	北大西洋 4
+Certification: Enemy Attacks	资格训练·应对来袭
+Enemy Detection \n\nEnemy interception \n\nElectronic warfare	探测敌情\n\n拦截来敌\n\n电子战
+North Atlantic 5	北大西洋 5
+Certification: Ground Enemies	资格训练·对地作战
+Special Forces \n\nGround attack \n\nAmphibious operations	特种部队行动\n\n对地攻击\n\n两栖作战
+South Pacific 1	南太平洋 1
+Operation Arrow Shield	“箭盾”行动
+MISSION: Patrol Coastal Waters\n\nINTEL: Expect fast moving enemy surface vessels\n\nLOG: E-2C Hawkeye in the air searching for enemy surface threats	任务　巡逻近岸海域\n\n情报　预计有敌高速水面舰艇出没\n\n保障　E-2C“鹰眼”已升空，正在搜索敌水面目标
+South Pacific 2	南太平洋 2
+Operation Arrow Load	“装箭”行动
+MISSION: Replenish carrier at sea\n\nINTEL: Potential air threats\n\nLOG: C-2 Greyhound cargo inbound	任务　为航母实施海上补给\n\n情报　可能遭遇空中威胁\n\n保障　C-2“灰狗”正载运物资飞往本舰
+South Pacific 3	南太平洋 3
+Operation Neptune Shield	“海神之盾”行动
+MISSION: Sweep for submarines\n\nINTEL: Diesel submarine attack fleet in region \n\nLOG: SH-60 Seahawk inbound	任务　在海区内搜索潜艇\n\n情报　海区内有敌柴电攻击潜艇群活动\n\n保障　SH-60“海鹰”正飞往本舰
+South Pacific 4	南太平洋 4
+Operation Neptune Sword	“海神之剑”行动
+MISSION: Sweep area for remaining surface threats\n\nINTEL: Fast attack craft and submarines in the region \n\nLOG: SH-60 Seahawk cargo inbound	任务　搜索海区内残余的水面目标\n\n情报　海区内有敌攻击快艇和潜艇活动\n\n保障　SH-60“海鹰”正载运物资飞往本舰
+South Pacific 5	南太平洋 5
+Operation Neptune Arrow	“海神之箭”行动
+MISSION: Clear region of enemy threats\n\nINTEL: Limited\n\nLOG: C-2 Greyhound cargo inbound	任务　肃清海区内的敌军威胁\n\n情报　所知有限\n\n保障　C-2“灰狗”正载运物资飞往本舰
+South Atlantic 1	南大西洋 1
+Operation Alpha	“阿尔法”行动
+MISSION: Search for enemy cruiser battle group\n\nINTEL: Expect fast moving enemy surface vessels\n\nLOG: S-3 Viking squadron inbound (medium range search aircraft for surface and submarine threats), F/A-18 Hornet squadron inbound	任务　搜索敌巡洋舰战斗群\n\n情报　预计有敌高速水面舰艇出没\n\n保障　S-3“北欧海盗”中队（中程对海搜索、搜潜）和 F/A-18“大黄蜂”中队正飞往本舰
+South Atlantic 2	南大西洋 2
+Operation Alpha Actual	“阿尔法实战”行动
+MISSION: Engage enemy cruiser battle group\n\nINTEL: Potential Air threats\n\nLOG: C-2 Greyhound cargo inbound, E-2C Hawkeye squadron inbound, F/A-18E Super Hornet squadron inbound, F/A-18 Hornet squadron inbound	任务　迎击敌巡洋舰战斗群\n\n情报　可能遭遇空中威胁\n\n保障　C-2“灰狗”载运物资来舰，E-2C“鹰眼”、F/A-18E“超级大黄蜂”和 F/A-18“大黄蜂”中队正飞往本舰
+South Atlantic 3	南大西洋 3
+Operation Alpha Storm	“阿尔法风暴”行动
+MISSION: Prepare to defend against counter attack\n\nINTEL: Diesel submarine attack fleet in region\n\nLOG: S-3 Viking squadron inbound, F/A-18 Hornet squadron inbound	任务　准备抵御敌军反击\n\n情报　海区内有敌柴电攻击潜艇群活动\n\n保障　S-3“北欧海盗”和 F/A-18“大黄蜂”中队正飞往本舰
+South Atlantic 4	南大西洋 4
+Operation Alpha Clear	“阿尔法清剿”行动
+MISSION: Secure the region of remaining enemy threats\n\nINTEL: Fast attack craft and submarines in the region\n\nLOG: E-2C Hawkeye squadron inbound, F/A-18E Super Hornet squadron inbound, S-3 Viking squadron inbound	任务　肃清残敌，确保海区安全\n\n情报　海区内有敌攻击快艇和潜艇活动\n\n保障　E-2C“鹰眼”、F/A-18E“超级大黄蜂”和 S-3“北欧海盗”中队正飞往本舰
+Mediterranean 1	地中海 1
+Operation Anaconda Coast	“巨蟒海岸”行动
+MISSION: Clear coastal waters in preparation for amphibious landing\n\nINTEL: Expect fast moving enemy surface vessels\n\nLOG: S-3 Viking squadron inbound	任务　肃清近岸海域，为两栖登陆做准备\n\n情报　预计有敌高速水面舰艇出没\n\n保障　S-3“北欧海盗”中队正飞往本舰
+Mediterranean 2	地中海 2
+Operation Anaconda Beach	“巨蟒滩头”行动
+MISSION: Clear coastal defenses\n\nINTEL: Enemy destroyers reported in the region\n\nLOG: F/A-18E Super Hornet squadron inbound	任务　摧毁敌岸防设施\n\n情报　据报海区内有敌驱逐舰活动\n\n保障　F/A-18E“超级大黄蜂”中队正飞往本舰
+Mediterranean 3	地中海 3
+Operation Anaconda Strike	“巨蟒突击”行动
+MISSION: Amphibious assault\n\nINTEL: Enemy air force activated\n\nLOG: CH-46 Chinook Helicopter Squadron inbound (amphibious assaults), S-3 Viking squadron inbound	任务　实施两栖突击\n\n情报　敌空军已出动\n\n保障　CH-46 直升机中队（两栖突击）和 S-3“北欧海盗”中队正飞往本舰
+Mediterranean 4	地中海 4
+Operation Anaconda Exit	“巨蟒撤离”行动
+MISSION: Resupply and support amphibious operations\n\nINTEL: Limited\n\nLOG: CH-46 Chinook squadron inbound	任务　补充物资，支援两栖作战\n\n情报　所知有限\n\n保障　CH-46 直升机中队正飞往本舰
+Arctic 1	北冰洋 1
+Operation Polar Den	“极地巢穴”行动
+MISSION: Enter region and search for nuclear submarine fleet\n\nINTEL: Enemy nuclear submarine in the region with destroyer screen\n\nLOG: S-3 Viking squadron inbound, SH-60 Seahawk squadron inbound, A/F-18E Super Hornet squadron inbound	任务　进入海区，搜索敌核潜艇群\n\n情报　海区内有敌核潜艇活动，外围有驱逐舰警戒\n\n保障　S-3“北欧海盗”、SH-60“海鹰”和 A/F-18E“超级大黄蜂”中队正飞往本舰
+Arctic 2	北冰洋 2
+Operation Polar Fury	“极地怒火”行动
+MISSION: Destroy enemy nuclear submarine fleet\n\nINTEL: Nuclear submarine fleet detected in region\n\nLOG: SH-60 Sheahawk squadron inbound, S-3 Viking squadron inbound	任务　歼灭敌核潜艇群\n\n情报　已在海区内发现敌核潜艇群\n\n保障　SH-60“海鹰”和 S-3“北欧海盗”中队正飞往本舰
+Arctic 3	北冰洋 3
+Operation Polar Revenge	“极地复仇”行动
+MISSION: Destroy enemy installations \n\nINTEL: Concentrated enemy coastal defenses and air power present in region\n\nLOG: F/A-18 Hornet squadron inbound, EA-6B Prowler squadron inbound (medium range search aircraft and EWA)	任务　摧毁敌方设施\n\n情报　敌军在该地区集中了岸防和空中力量\n\n保障　F/A-18“大黄蜂”和 EA-6B“徘徊者”中队（中程搜索、电子战 EWA）正飞往本舰
+Arctic 4	北冰洋 4
+Operation Polar Shield	“极地之盾”行动
+MISSION: Patrol and secure the area\n\nINTEL: Enemy cruiser in the region\n\nLOG: EA-6B Prowler squadron, F/A-18 Hornet squadron inbound, S-3 Viking squadron inbound	任务　巡逻并确保海区安全\n\n情报　海区内有敌巡洋舰活动\n\n保障　EA-6B“徘徊者”中队，另有 F/A-18“大黄蜂”和 S-3“北欧海盗”中队正飞往本舰
+Indian 1	印度洋 1
+Operation Red Beach	“红色滩头”行动
+MISSION: Rotate squadron, resupply at sea\n\nINTEL: Enemy air force active\n\nLOG: F/A-18 Hornet squadron outbound, F/A-18E Super Hornet squadron inbound, S-3 Viking squadron inbound	任务　轮换飞行中队，实施海上补给\n\n情报　敌空军正在活动\n\n保障　F/A-18“大黄蜂”中队离舰，F/A-18E“超级大黄蜂”和 S-3“北欧海盗”中队正飞往本舰
+Indian 2	印度洋 2
+Operation Red Flag	“红旗”行动
+MISSION: Destroy enemy battle group\n\nINTEL: Enemy Battleship in the region\n\nLOG: F/A-18E Super Hornet squadron inbound, EA-6B Prowler squadron inbound, S-3 Viking squadron inbound, E-2C Hawkeye inbound	任务　歼灭敌战斗群\n\n情报　海区内有敌战列舰活动\n\n保障　F/A-18E“超级大黄蜂”、EA-6B“徘徊者”和 S-3“北欧海盗”中队及 E-2C“鹰眼”正飞往本舰
+Indian 3	印度洋 3
+Red Fist	红拳
+MISSION: Move to coast and conduct clandestine raids and ground strikes\n\nINTEL: Unknown enemy installations, nuclear submarines in the area\n\nLOG: SH-60 Seahawk squadron inbound, EA-6B Prowler squadron inbound	任务　驶近海岸，实施秘密袭击和对地打击\n\n情报　敌方设施情况不明，海区内有核潜艇活动\n\n保障　SH-60“海鹰”和 EA-6B“徘徊者”中队正飞往本舰
+Indian 4	印度洋 4
+Red Defender	红色卫士
+MISSION: Survive counter attack\n\nINTEL: Enemy Battleships/Cruisers in the region, Enemy Long range bombers active in region\n\nLOG: EA-6B Prowler squadron inbound, S-3 Viking squadron inbound	任务　顶住敌军反击\n\n情报　海区内有敌战列舰和巡洋舰，敌远程轰炸机正在活动\n\n保障　EA-6B“徘徊者”和 S-3“北欧海盗”中队正飞往本舰
+South China 1	南海 1
+Operation Quicksand	“流沙”行动
+MISSION: Resupply and prepare for amphibious operations\n\nINTEL: Enemy air force active\n\nLOG: V-22 Osprey squadrons inbound, F/A-18E Super Hornet outbound, AV-8B Harrier squadron inbound	任务　补充物资，准备实施两栖作战\n\n情报　敌空军正在活动\n\n保障　多个 V-22“鱼鹰”中队正飞往本舰，F/A-18E“超级大黄蜂”离舰，AV-8B“鹞”中队正飞往本舰
+South China 2	南海 2
+Operation Distant Arrow	“远箭”行动
+MISSION: Amphibious assault and support\n\nINTEL: Enemy fast attack vessels in the area\n\nLOG: S-3 Viking squadron inbound, EA-6B Prowler inbound	任务　实施两栖突击及支援作战\n\n情报　海区内有敌攻击快艇活动\n\n保障　S-3“北欧海盗”中队和 EA-6B“徘徊者”正飞往本舰
+South China 3	南海 3
+Operation Eastern Arrow	“东方之箭”行动
+MISSION: Assault support and counterattack defense\n\nINTEL: Unknown enemy installations, submarines in the area\n\nLOG: EA-6B Prowler squadron inbound	任务　支援突击，抵御敌军反击\n\n情报　敌方设施情况不明，海区内有潜艇活动\n\n保障　EA-6B“徘徊者”中队正飞往本舰
+South China 4	南海 4
+Operation Arrow Exit	“撤箭”行动
+MISSION: Rotate Marines out, new squadron in\n\nINTEL: Enemy Battleships/Cruisers in the region, Enemy Long range bombers active in region\n\nLOG: S-3 Viking squadron inbound, F/A-18E Super Hornet squadron inbound, V-22 Prowler squadron outbound, E-2C Hawkeye squadron inbound, AV-8B Harrier squadron outbound	任务　撤换海军陆战队，接收新中队\n\n情报　海区内有敌战列舰和巡洋舰，敌远程轰炸机正在活动\n\n保障　S-3“北欧海盗”、F/A-18E“超级大黄蜂”和 E-2C“鹰眼”中队来舰，V-22 和 AV-8B“鹞”中队离舰
+North Pacific 1	北太平洋 1
+Red Orca	红色虎鲸
+MISSION: Search for Enemy Surface battle group\n\nINTEL: Enemy air force active\n\nLOG: F/A-18E Super Hornet squadron inbound	任务　搜索敌水面舰艇战斗群\n\n情报　敌空军正在活动\n\n保障　F/A-18E“超级大黄蜂”中队正飞往本舰
+North Pacific 2	北太平洋 2
+Red Giant	红巨星
+MISSION: Engage enemy surface Carrier group\n\nINTEL: Enemy fast attack vessels in the area\n\nLOG: SH-60 Seahawk squadron inbound, A/F-18E Super Hornet squadron inbound	任务　迎击敌航母编队\n\n情报　海区内有敌攻击快艇活动\n\n保障　SH-60“海鹰”和 A/F-18E“超级大黄蜂”中队正飞往本舰
+North Pacific 3	北太平洋 3
+Red Cave	红色洞窟
+MISSION: Attack Naval installations\n\nINTEL: Attack Naval installations\n\nLOG: F/A-18E Super Hornet squadron inbound, F/A-18E Super Hornet squadron outbound	任务　攻击敌海军设施\n\n情报　攻击敌海军设施\n\n保障　F/A-18E“超级大黄蜂”中队来舰，F/A-18E“超级大黄蜂”中队离舰
+North Pacific 4	北太平洋 4
+Red Exit	红色撤离
+MISSION: Destroy the Carrier Group\n\nINTEL: Enemy Battleships/Cruisers in the region, Enemy Long range bombers active in region\n\nLOG: F/A-18E Super Hornet squadron inbound	任务　歼灭敌航母编队\n\n情报　海区内有敌战列舰和巡洋舰，敌远程轰炸机正在活动\n\n保障　F/A-18E“超级大黄蜂”中队正飞往本舰
+# 难度
+Lieutenant	海军上尉
+An easy challenge for beginners.	难度较低，适合初次指挥甲板作业的玩家。
+Admiral	海军上将
+A challenge fit for the master carrier deck commander.	难度最高，考验资深指挥官的甲板调度能力。
+Captain	海军上校
+A slightly harder challenge, offering more enemies and potential for malfunctions.	难度稍高，来敌更多，舰载机更易发生故障。
+# 教程 01
+Welcome aboard, Commander! The crew is ready and waiting for you to take us through the military training exercises.	指挥官，欢迎登舰！全舰官兵已准备就绪，等候您指挥训练。
+After the aircraft has come to a complete stop, select the aircraft and then CLICK on any of the highlighted icons to park it and end this segment.	待飞机完全停稳后，选中飞机，再单击任一高亮图标，将飞机移至停机位，完成本段训练。
+After the aircraft has come to a complete stop, select the aircraft and then TAP on any of the highlighted icons to park it and end this segment.	待飞机完全停稳后，选中飞机，再轻触任一高亮图标，将飞机移至停机位，完成本段训练。
+The rotating icon above the aircraft indicates that the deck crew are on their way to the aircraft.\nOnce they are there, the icon will fill according to their progress.	飞机上方的图标旋转，表示甲板勤务人员正在赶往该机。\n人员到位后，图标会随作业进度逐渐填满。
+We are now ready to launch the aircraft, CLICK on the arrows that appear in front of it.	飞机已准备好起飞。单击机头前方的箭头，放飞飞机。
+We are now ready to launch the aircraft, TAP on the arrows that appear in front of it.	飞机已准备好起飞。轻触机头前方的箭头，放飞飞机。
+Great! The aircraft is ready to go. Select it and move it to one of the four catapults on the deck to get it ready for launch.	很好！飞机已准备就绪。选中飞机，将其移至甲板上四部弹射器中的任意一部，准备弹射起飞。
+First things first, let’s get our aircraft fueled. CLICK and HOLD your cursor over the aircraft to show the action menu, and then CLICK the <color={REFUEL}>[REFUEL]</color> icon to get the crew to fuel it.	先为飞机加油。在飞机上按住鼠标左键，调出操作菜单，再单击 <color={REFUEL}>[加油]</color> 图标，派甲板勤务人员为飞机加油。
+First things first, let’s get our aircraft fueled. TAP and HOLD the aircraft to open the action menu, then TAP the <color={REFUEL}>[REFUEL]</color> icon to get the crew to fuel it.	先为飞机加油。长按飞机，调出操作菜单，再轻触 <color={REFUEL}>[加油]</color> 图标，派甲板勤务人员为飞机加油。
+A mission can be removed from the Launch box queue by selecting the mission and then aborting it.	选中出动队列中的任务，再中止任务，即可将其移出队列。
+The aircraft has reached the landing queue and needs to be cleared for landing.\nThe aircraft will land automatically when it reaches the end of the queue, but you can land it before that. \nCLICK on the aircraft and then click on the moving arrows on the runway to land it.	飞机已进入着舰队列，正等待着舰许可。\n飞机到达队列末端时会自动着舰，您也可以提前指挥其着舰。\n单击飞机，再单击着舰跑道上移动的箭头，指挥飞机着舰。
+The aircraft has reached the landing queue and needs to be cleared for landing.\r\nThe aircraft will land automatically when it reaches the end of the queue, but you can land it before that. \r\nTAP on the aircraft and then click on the moving arrows on the runway to land it.	飞机已进入着舰队列，正等待着舰许可。\r\n飞机到达队列末端时会自动着舰，您也可以提前指挥其着舰。\r\n轻触飞机，再轻触着舰跑道上移动的箭头，指挥飞机着舰。
+You can change the view by selecting the Launch, Land or Free Camera. In the Free camera view, you can zoom in and out with the mouse wheel or pan while holding down the right mouse button.	可选择放飞、着舰或自由视角。使用自由视角时，滚动鼠标滚轮可缩放画面，按住鼠标右键拖动可平移视角。
+You can change the view by selecting the Launch, Land or Free Camera. In the Free camera view, you can zoom in and out and move around using two finger dragging.	可选择放飞、着舰或自由视角。使用自由视角时，可用双指拖动来缩放或平移画面。
+Congratulations! You've completed your first landing.	恭喜您首次指挥飞机成功着舰！
+This is the Landing box, where all your aircraft appear when coming in to land. The top half is for fixed wing aircraft and the bottom for vertical take-off aircraft.	这是着舰队列，所有进场待降的舰载机都会显示在这里。上半区为固定翼飞机，下半区为垂直起飞的航空器。
+This is the Radar display, used to track all your aircraft as well as all enemy threats.	这是雷达显示屏，用于跟踪我方所有舰载机及敌方威胁。
+This is the Launch box. All missions have to be queued before launch.	这是出动队列。所有任务都必须先加入队列，才能放飞舰载机。
+\n\nSwipe up to enlarge the radar, swipe down to collapse it.	\n\n向上滑动可展开雷达，向下滑动可收起雷达。
+You can scroll the screen left and right by either moving your mouse to the Left or Right side of the screen or using the 'A' and 'D' keys.	将鼠标指针移至屏幕左右两侧，或按 A 键向左、D 键向右平移画面。
+You can scroll the screen left and right by DRAGGING with one finger to the left and right in the game screen.	在屏幕上用单指向左或向右拖动，即可左右平移画面。
+# 教程 02
+Let's now send out a submarine <color={SUB}>[SUB]</color> search mission. CLICK on the yellow radar button and then the QUEUE button to confirm the mission order as the SH-60 is the only aircraft currently available for this type of mission.	现在执行搜潜 <color={SUB}>[SUB]</color> 任务。当前只有 SH-60 能执行这项任务，单击黄色雷达按钮，再单击“加入队列”确认。
+Let's now send out a submarine <color={SUB}>[SUB]</color> search mission. TAP on the yellow radar button and then the QUEUE button to confirm the mission order as the SH-60 is the only aircraft currently available for this type of mission.	现在执行搜潜 <color={SUB}>[SUB]</color> 任务。当前只有 SH-60 能执行这项任务，轻触黄色雷达按钮，再轻触“加入队列”确认。
+Load the helicopter with the matching submarine <color={SUB}>[SUB]</color> mission loadout. Once fuelled and loaded, the helicopter will turn yellow.\nNow, select and launch the helicopter by CLICKING on the arrows.	为直升机选用搜潜 <color={SUB}>[SUB]</color> 挂载。加油和挂载完成后，直升机将变为黄色。\n选中直升机，单击箭头放飞。
+Load the helicopter with the matching submarine <color={SUB}>[SUB]</color> mission loadout. Once fuelled and loaded, the helicopter will turn yellow.\r\nNow, select and launch the helicopter by TAPPING on the arrows.	为直升机选用搜潜 <color={SUB}>[SUB]</color> 挂载。加油和挂载完成后，直升机将变为黄色。\r\n选中直升机，轻触箭头放飞。
+The radar array on the carrier has limited range, so early warning and detection missions need to be launched to search for threats in the air, on the surface, and under the water.\nThe earlier the threats are detected, the more time you will have to intercept and destroy them.	航母的雷达探测距离有限，需要派机执行预警和探测任务，搜索空中、水面及水下威胁。\n越早发现威胁，留给您拦截并摧毁目标的时间就越充裕。
+The aircraft has now commenced with the search mission. The radar detection range is increased and remains that way until the aircraft lands and the search mission ends. Enemy threats always appear from the righthand side of the radar display.	飞机已开始执行搜索任务。雷达探测范围随之扩大，直至飞机着舰、搜索任务结束。敌方目标总是从雷达显示屏右侧出现。
+Time can be accelerated by pressing and holding the SPACE key or holding down the acceleration button. Now use time acceleration to bring both aircraft to land.	按住空格键（SPACE）或加速按钮可加快时间流逝。现在请加速，直到两架舰载机都已着舰。
+Time can be accelerated by TAPPING and HOLDING the acceleration button. Now use time acceleration to bring both aircraft to land.	长按加速按钮可加快时间流逝。现在请加速，直到两架舰载机都已着舰。
+The mission is now confirmed and the crew now need to load an aircraft to complete the mission.\nSelect an aircraft corresponding to the type selected in the mission order, open the aircraft action menu and select the aircraft <color={AIR}>[AIR]</color> loadout. Once this is completed, the aircraft will turn red.\nThen launch the aircraft.	任务已确认，甲板勤务人员需要为飞机装配任务挂载。\n按任务指令选中相应机型，打开操作菜单，选择对空 <color={AIR}>[AIR]</color> 挂载。装配完成后，飞机将变为红色。\n随后放飞飞机。
+Aircraft have either short, medium or long range radars.\nWhen you are selecting an aircraft for a search mission, the range of the radar will be indicated. Once you have decided on the aircraft, CLICK on the QUEUE button to confirm the mission.	机载雷达分为近程、中程和远程三种。\n为搜索任务选择飞机时，界面会显示雷达探测距离。选定飞机后，单击“加入队列”确认任务。
+Aircraft have either short, medium or long range radars.\r\nWhen you are selecting an aircraft for a search mission, the range of the radar will be indicated. Once you have decided on the aircraft, TAP on the QUEUE button to confirm the mission.	机载雷达分为近程、中程和远程三种。\r\n为搜索任务选择飞机时，界面会显示雷达探测距离。选定飞机后，轻触“加入队列”确认任务。
+Let's send out an aircraft <color={AIR}>[AIR]</color> search mission.\nCLICK on the red radar button.	现在派机执行对空搜索 <color={AIR}>[AIR]</color> 任务。\n单击红色雷达按钮。
+Let's send out an aircraft <color={AIR}>[AIR]</color> search mission.\r\nTAP on the red radar button.	现在派机执行对空搜索 <color={AIR}>[AIR]</color> 任务。\r\n轻触红色雷达按钮。
+A mission request appears in the launch box. CLICK on the flashing aircraft icon to cycle through available aircraft for the mission.	出动队列中会出现任务请求。单击闪烁的飞机图标，依次切换可执行该任务的机型。
+A mission request appears in the launch box. TAP on the flashing aircraft icon to cycle through available aircraft for the mission.	出动队列中会出现任务请求。轻触闪烁的飞机图标，依次切换可执行该任务的机型。
+# 教程 03
+Once fully repaired, select and move the helicopter to an elevator and take it up to the Flight Deck.\nRefuel and launch it to complete the mission.	维修完毕后，选中直升机，将其移至升降机，送上飞行甲板。\n为直升机加油并放飞，即可完成任务。
+CLICK on the conning tower to change the view to see the hangar deck.	单击舰岛，切换到机库甲板视角。
+TAP on the conning tower to change the view to see the hangar deck.	轻触舰岛，切换到机库甲板视角。
+CLICK on the conning tower to change the view to the hangar deck.\nSelect and move the helicopter to any of the flashing parking bays to be automatically repaired.	单击舰岛，切换到机库甲板视角。\n选中直升机，将其移至任一闪烁的停机位，维修将自动开始。
+TAP on the conning tower to change the view to the hangar deck.\r\nSelect and move the helicopter to any of the flashing parking bays to be automatically repaired.	轻触舰岛，切换到机库甲板视角。\r\n选中直升机，将其移至任一闪烁的停机位，维修将自动开始。
+First, let's unload the cargo. Select the helicopter with the cargo icon and move it to either one of the two cargo unloading bays.	先卸货。选中带有货物图标的直升机，将其移至两个卸货机位中的任意一个。
+A outbound mission is automatically created in the Launch box.\nThe cargo tractor will wait on the elevator to take the cargo down to the hangar deck.\nCLICK on the elevator button to send the elevator down.	系统已自动在出动队列中生成一项任务。\n货运牵引车将在升降机上待命，准备将物资运至机库甲板。\n单击升降机按钮，将升降机降下。
+A outbound mission is automatically created in the Launch box.\nThe cargo tractor will wait on the elevator to take the cargo down to the hangar deck.\nTAP on the elevator button to send the elevator down.	系统已自动在出动队列中生成一项任务。\n货运牵引车将在升降机上待命，准备将物资运至机库甲板。\n轻触升降机按钮，将升降机降下。
+The helicopter’s cargo has been unloaded and the cargo vehicle will now automatically make its way to the bay to collect the cargo.	直升机已卸货。货运牵引车会自动驶向卸货机位，接运物资。
+To complete the cargo mission, you'll need to refuel and launch the cargo helicopter off the carrier. \nRefuel and move it to any of the helibays and launch it.	要完成运输任务，需为运输直升机加油并将其放飞。\n加油后，将其移至任一直升机起降点，再将其放飞。
+Commander, there are two helicopters inbound to landing. One is carrying cargo and the other is damaged. Proceed to land them both.	指挥官，两架直升机正进场着舰，一架载有物资，另一架受损。请指挥两机着舰。
+Now to attend to the damaged helicopter.\nSelect and move it to an elevator and then send the elevator down to the hangar deck.	现在处理受损的直升机。\n选中直升机，将其移至升降机，再操作升降机降至机库甲板。
+Keeping your fleet maintained is of utmost importance. A damaged aircraft is more likely to malfunction when launching or landing.	务必做好舰载机维护。受损的舰载机在起飞或着舰时更容易出现故障。
+# 教程 04
+CLICK on the enemy aircraft that has been detected in the <color={AIR}>[AIR]</color> channel, then CLICK the QUEUE button in the Launch box to confirm the mission.	单击对空 <color={AIR}>[AIR]</color> 通道内探测到的敌机，再单击出动队列中的“加入队列”，确认截击任务。
+TAP on the enemy aircraft that has been detected in the <color={AIR}>[AIR]</color> channel, then TAP the QUEUE button in the Launch box to confirm the mission.	轻触对空 <color={AIR}>[AIR]</color> 通道内探测到的敌机，再轻触出动队列中的“加入队列”，确认截击任务。
+An enemy aircraft has been detected!\nWe need to launch a mission to intercept it before it comes within striking distance of the carrier.	发现敌机！\n立即放飞舰载机实施截击，务必在敌机进入对舰攻击距离前将其拦下。
+Now let's search for enemy submarines <color={SUB}>[SUB]</color>.\nCLICK on the <color={SUB}>[SUB]</color> search button and queue the mission in the Launch box.\nLoad a helicopter for a <color={SUB}>[SUB]</color> mission and launch it!	现在开始搜索敌潜艇 <color={SUB}>[SUB]</color>。\n单击搜潜 <color={SUB}>[SUB]</color> 按钮，将任务加入出动队列。\n为直升机选用反潜 <color={SUB}>[SUB]</color> 挂载，然后放飞！
+Now let's search for enemy submarines <color={SUB}>[SUB]</color>.\r\nTAP on the <color={SUB}>[SUB]</color> search button and queue the mission in the Launch box.\r\nLoad a helicopter for a <color={SUB}>[SUB]</color> mission and launch it!	现在开始搜索敌潜艇 <color={SUB}>[SUB]</color>。\r\n轻触搜潜 <color={SUB}>[SUB]</color> 按钮，将任务加入出动队列。\r\n为直升机选用反潜 <color={SUB}>[SUB]</color> 挂载，然后放飞！
+Keep your eye on the radar while the helicopter is searching for an enemy target. You can hold the SPACE key to speed up time.	直升机搜索敌方目标时，请密切关注雷达。按住空格键（SPACE）可加快时间流逝。
+Keep your eye on the radar while the helicopter is searching for an enemy target. TAP and HOLD the accelerator to speed up time.	直升机搜索敌方目标时，请密切关注雷达。长按加速按钮可加快时间流逝。
+Select an aircraft that corresponds to the aircraft in the Launch box (F18).\nOpen the aircraft action menu and load it for an <color={AIR}>[AIR]</color> mission and then launch it!	按出动队列的要求，选中一架 F18。\n打开操作菜单，选择对空 <color={AIR}>[AIR]</color> 挂载，然后放飞！
+An enemy warship has been detected! We need to launch a mission to intercept it before it comes within striking distance of the carrier.	发现敌舰！立即放飞舰载机实施拦截，务必在敌舰进入对舰攻击距离前将其拦下。
+Once the mission has intercepted the enemy surface threat, land the mission.	完成对海拦截后，指挥执行任务的舰载机着舰。
+In the future you can cycle through both aircraft to select, but right now you only have F18's for the Intercept and a F18S for the <color={EWA}>[EWA]</color> mission. The F18S is the Super Hornet and has distinctive, yellow markings.\r\nCLICK the QUEUE button.	今后两项任务都可以切换机型。目前只能由 F18 执行拦截，F18S 执行电子战 <color={EWA}>[EWA]</color> 任务。F18S 即“超级大黄蜂”，机身有醒目的黄色标记。\r\n单击“加入队列”。
+In the future you can cycle through both aircraft to select, but right now you only have F18's for the Intercept and a F18S for the <color={EWA}>[EWA]</color> mission. The F18S is the Super Hornet and has distinctive, yellow markings.\r\nTAP the QUEUE button.	今后两项任务都可以切换机型。目前只能由 F18 执行拦截，F18S 执行电子战 <color={EWA}>[EWA]</color> 任务。F18S 即“超级大黄蜂”，机身有醒目的黄色标记。\r\n轻触“加入队列”。
+Enemy surface ships and submarines also attack the carrier, so it's advisable to keep search missions airborne in each of the channels in the radar.	敌水面舰艇和潜艇也会攻击航母。建议为雷达各通道常备空中搜索兵力。
+An enemy submarine has been detected. Click on the enemy submarine to initiate a <color={SUB}>[SUB]</color> mission in the Launch box. Queue the mission, then load and launch the helicopter to intercept the submarine.	发现敌潜艇。单击敌潜艇，在出动队列中发起反潜攻击 <color={SUB}>[SUB]</color> 任务。将任务加入队列，为直升机装配相应挂载，随后放飞，攻击敌潜艇。
+An enemy submarine has been detected. TAP on the enemy submarine to initiate a <color={SUB}>[SUB]</color> mission in the Launch box. Queue the mission, then load and launch the helicopter to intercept the submarine.	发现敌潜艇。轻触敌潜艇，在出动队列中发起反潜攻击 <color={SUB}>[SUB]</color> 任务。将任务加入队列，为直升机装配相应挂载，随后放飞，攻击敌潜艇。
+Whenever an aircraft lands, a buzzer will sound to remind you to clear the runway.	每当有舰载机着舰，蜂鸣器都会响起，提醒您及时清空着舰跑道。
+Click on the enemy in the radar, select a plane to use from the outbound entry, and click QUEUE to add an intercept mission to your outbound queue.	单击雷达上的敌方目标，在出动任务栏中选定机型，再单击“加入队列”，将拦截任务加入出动队列。
+TAP on the enemy in the radar, select a plane to use from the outbound entry, and TAP QUEUE to add an intercept mission to your outbound queue.	轻触雷达上的敌方目标，在出动任务栏中选定机型，再轻触“加入队列”，将拦截任务加入出动队列。
+Whenever an enemy target requires three or more aircraft to intercept, it needs to be preceded by an Electronic Warfare mission <color={EWA}>[EWA]</color>.\nCLICK on the enemy warship and you will notice two missions appear in the Launch box.	若拦截某一目标需要三架或更多舰载机，就必须先执行电子战 <color={EWA}>[EWA]</color> 任务。\n单击敌舰，您会看到出动队列中出现两项任务。
+Whenever an enemy target requires three or more aircraft to intercept, it needs to be preceded by an Electronic Warfare mission <color={EWA}>[EWA]</color>.\r\nTAP on the enemy warship and you will notice two missions appear in the Launch box.	若拦截某一目标需要三架或更多舰载机，就必须先执行电子战 <color={EWA}>[EWA]</color> 任务。\r\n轻触敌舰，您会看到出动队列中出现两项任务。
+Your aircraft is now en route to intercept the enemy threat!\nThe enemy threat is destroyed once the intercept aircraft reaches it.	我方飞机正飞往目标实施拦截！\n截击机抵达目标位置后，敌方目标即被摧毁。
+Now load the S18 with a <color={EWA}>[EWA]</color> mission and three F18s with <color={SUR}>[SUR]</color> missions.\nLaunch the aircraft as they get to the catapults.	为 S18 选用电子战 <color={EWA}>[EWA]</color> 挂载，为三架 F18 选用对海 <color={SUR}>[SUR]</color> 挂载。\n各机到达弹射器后，依次放飞。
+# 教程 05
+A ground target has been detected! The threat is unknown which means you need to launch a Special Forces Team to go and investigate.	发现地面目标！威胁类型不明，需派特种部队前往侦察。
+This concludes your training.\nCongratulations! You're now fully certified.	训练到此结束。\n恭喜您通过全部资格考核！
+Land targets are the most deadly enemies the carrier faces so it is vital that you prioritise these missions. One hit from a land enemy could sink your carrier.	地面目标对航母的威胁最大，必须优先处置。岸上敌军只需命中一次，就可能击沉航母。
+Another ground threat has been detected. Send out another special forces <color={SPE}>[SPE]</color> mission to reveal the threat type.	又发现一处地面威胁。再次派出特种部队 <color={SPE}>[SPE]</color>，查明威胁类型。
+It’s the final stage of the Flight and Deck Certification exercises, Commander, and the focus will be on land enemies.	指挥官，飞行与甲板作业资格训练已进入最后阶段，本阶段的重点是应对地面威胁。
+You've done it, Commander! You've defeated both of the land enemies.	指挥官，两个地面目标均已被您摧毁！
+The threat has been revealed as an enemy coastal battery. Select the threat and queue the mission.\nSelect an aircraft, open the action menu and select the anti-ground target  <color={CAS}>[CAS]</color> loadout.\nLaunch the aircraft.	已查明目标为敌岸炮阵地。选中目标，将任务加入队列。\n选中飞机，打开操作菜单，选择用于对地攻击的近距空中支援 <color={CAS}>[CAS]</color> 挂载。\n放飞飞机。
+Select the ground target in the radar and queue the mission.\nSelect a helicopter, open the action menu and select the special forces <color={SPE}>[SPE]</color> mission loadout.\nProceed to launch the aircraft.	在雷达上选中地面目标，将任务加入队列。\n选中直升机，打开操作菜单，选择特种作战 <color={SPE}>[SPE]</color> 挂载。\n放飞直升机。
+The <color={SPE}>[SPE]</color> mission has revealed an enemy beach head. This requires an amphibious mission <color={AMP}>[AMP]</color>, so queue the mission and load up the relevant aircraft to defeat this enemy.	特种作战 <color={SPE}>[SPE]</color> 已查明目标为敌滩头阵地。需实施两栖作战 <color={AMP}>[AMP]</color>，请将任务加入队列，为相应机型装配挂载，消灭该目标。
+# 教程 06
+Welcome to your first deployment!\nAdhere to the following protocols and you will complete your mission:\n1. Always have search aircraft in the <color={AIR}>[AIR]</color>, <color={SUR}>[SUR]</color> and <color={SUB}>[SUB]</color> channels\n2. Keep the runway clear at all times\n3. Keep as many fueled aircraft on the upper deck as is possible\n4. Maintain your aircraft	这是您的首次部署！\n执行任务时，请遵守以下规程。\n1. 对空 <color={AIR}>[AIR]</color>、对海 <color={SUR}>[SUR]</color> 和搜潜 <color={SUB}>[SUB]</color> 三个通道都要保持空中搜索\n2. 随时保持着舰跑道畅通\n3. 飞行甲板上尽量多留已加满油的舰载机\n4. 做好舰载机维护
+As this is your first deployment, an EC-2 Hawkeye early warning aircraft is already in the air searching for <color={SUR}>[SUR]</color> threats.\nIn future deployments you will need to queue and launch your own search missions.\nGood hunting!	这是您的首次部署，已有一架 EC-2“鹰眼”预警机在空中搜索水面 <color={SUR}>[SUR]</color> 目标。\n今后部署时，您需要自行将搜索任务加入队列并放飞搜索机。\n祝您旗开得胜！
+Two conditions have to be met for a valid launch:\r\n\r\n1. Mission created in the Outbound box (either search or intercept) \r\n2. Mission aircraft type and armaments (color) match the aircraft to launch\r\nRed arrows appear at the catapult/helipad if either of these conditions are not met	放飞舰载机须同时满足以下两个条件。\r\n\r\n1. 已在出动队列中创建搜索或拦截任务\r\n2. 待放飞飞机的机型和武器挂载（颜色）均与任务要求相符\r\n任一条件未满足，弹射器或直升机起降点就会出现红色箭头。

@@ -1,0 +1,131 @@
+# 主菜单与设置
+GAME MODE	游戏模式
+CHOOSE A GAME MODE	选择游戏模式
+CAMPAIGN	战役
+CAMPAIGN SELECTION	选择战役
+QUICK GAME	快速游戏
+SURVIVAL	生存模式
+GAME PAUSED	游戏暂停
+SETTINGS	设置
+EXIT	退出
+EXIT TO DESKTOP	退出游戏
+EXIT TO MENU	返回主菜单
+Quit	退出
+CONTINUE	继续
+CONTINUE >	继续 >
+START	开始
+YES	是
+NO	否
+BACK	返回
+APPLY	应用
+CANCEL	取消
+RESET	重置
+UNLOCK	解锁
+RESUME	继续游戏
+REPLAY LEVEL	重玩本关
+RESTART LEVEL	重新开始
+COMPLETE LEVEL	结束本关
+BRIEFING	简报
+MISSION BRIEFING	任务简报
+MISSION	任务
+LEVEL NAME	关卡名称
+Level Simple Name	关卡简称
+Confirmation?	确认操作
+Are you sure you want to exit the game?\nYour current progress will be lost.	确定要退出游戏吗？\n本局进度将丢失。
+Are you sure you want to return to the main menu?\nYour current progress will be lost.	确定要返回主菜单吗？\n本局进度将丢失。
+Are you sure you want to restart the current level?	确定要重新开始本关吗？
+Are you sure you want to reset your campaign progress?	确定要重置战役进度吗？
+Are you sure you want to unlock all levels?	确定要解锁所有关卡吗？
+Reset campaign progress	重置战役进度
+Unlock next campaign level	解锁下一关
+Use precise radial selection	精确选择环形菜单选项
+Show Invalid Mission warnings	显示任务不匹配警告
+ALWAYS SHOW THIS MESSAGE	始终显示此提示
+GAME	游戏
+AUDIO	音频
+VIDEO	画面
+GAME SETTINGS	游戏设置
+AUDIO SETTINGS	音频设置
+VIDEO SETTINGS	画面设置
+POST PROCESSING SETTINGS:	后期处理设置
+Screen resolution	屏幕分辨率
+Toggle fullscreen	全屏显示
+Antialiasing	抗锯齿
+Reflections	反射
+Screen Space Reflection	屏幕空间反射
+Bloom	泛光
+Ambient Occlusion	环境光遮蔽
+Quality level	画质
+Very Low	极低
+Low	低
+Medium	中
+High	高
+Very High	极高
+Ultra	最高
+Fantastic	极高
+Beautiful	高
+Good	良好
+Simple	普通
+Fast	低
+Fastest	极低
+Disabled	关闭
+Enabled	开启
+Off	关闭
+On	开启
+Master volume	主音量
+Sound volume	音效音量
+Music volume	音乐音量
+Callsigns	呼号
+Enable call signs	启用呼号
+Music	音乐
+SFX	音效
+Enemies will assault your carrier over time,  missions will be queued from time to time, and malfunctions will occur.	敌军将陆续来袭。新任务会不时加入队列，装备也可能发生故障。
+In a quick game, enemies will assault your carrier over time. Missions will be queued from time to time, and malfunctions will occur.	快速游戏中，敌军将陆续来袭。新任务会不时加入队列，装备也可能发生故障。
+This is survival, your fate is sealed, you will fail, but how long can you last?	生存模式下，航母终将沉没。你能坚守多久？
+# 结算与军衔
+CURRENT RANK	当前军衔
+CURRENT RANK:	当前军衔
+YOUR CURRENT RANK:	当前军衔
+NEW RANK	晋升军衔
+YOU HAVE REACHED A NEW RANK:	你已晋升为
+Your previous best:	此前最佳成绩
+BEST	最佳
+Your <color=#{0}>NEW</color> best:	个人<color=#{0}>新</color>纪录
+TRY AGAIN	再试一次
+THE END	战役结束
+VICTORY	胜利
+VICTORY!	胜利！
+DEFEAT!	失败！
+WAAAH... dead!	航母沉没！
+Seaman Recruit	三等水兵
+Seaman Apprentice	二等水兵
+Seaman	一等水兵
+Petty Officer 3rd Class	三等军士
+Petty Officer 2nd Class	二等军士
+Petty Officer 1st Class	一等军士
+Chief Petty Officer	军士长
+Senior Chief Petty Officer	高级军士长
+Master Chief Petty Officer	一级军士长
+Fleet/Commander Master Chief Petty Officer	舰队／司令部一级军士长
+Master Chief Petty Officer of the Navy	海军总军士长
+Chief Warrant Officer 2	二级准尉
+Chief Warrant Officer 3	三级准尉
+Chief Warrant Officer 4	四级准尉
+Chief Warrant Officer 5	五级准尉
+Ensign	海军少尉
+Lieutenant Junior Grade	海军中尉
+Lieutenant Commander	海军少校
+Commander	海军中校
+Rear Admiral (Lower Half)	海军准将
+Rear Admiral (Upper Half)	海军少将
+Vice Admiral	海军中将
+Admiral Chief of Naval Ops	海军上将（海军作战部长）
+Fleet Admiral	海军五星上将
+# 异常对话框
+An unexpected error has occured	发生意外错误
+A catastrophic event has occurred!	发生严重错误！
+<size=30>The game has run into an unexpected problem and needs to restart.</size>\nPlease consider submitting the report below to help our developers trace the cause of the issue.	<size=30>游戏遇到异常，需要重新启动。</size>\n你可以提交下方报告，帮助开发人员查明原因。
+Copy to clipboard	复制到剪贴板
+Email support	联系技术支持
+CRC ERROR	CRC 校验错误
+YOUR GAME INSTALLATION IS CORRUPT\n\nPLEASE REINSTALL	游戏文件已损坏\n\n请重新安装游戏

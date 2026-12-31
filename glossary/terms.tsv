@@ -1,0 +1,273 @@
+﻿类别	英文	建议译名	适用语境或说明	依据
+航母与甲板	Aircraft Carrier	航空母舰	简报中可简称航母。	项目术语规范
+航母与甲板	Flight Deck	飞行甲板		项目术语规范
+航母与甲板	Hangar Deck	机库甲板		项目术语规范
+航母与甲板	Hangar	机库		项目术语规范
+航母与甲板	Island	舰岛	教程中 conning tower 指航母舰岛。	项目术语规范
+航母与甲板	Air Boss	航空长		项目术语规范
+航母与甲板	Flight Deck Officer	飞行甲板军官		项目术语规范
+航母与甲板	Deck Crew	甲板勤务人员		项目术语规范
+航母与甲板	Ground Crew	地勤人员		项目术语规范
+航母与甲板	Catapult	弹射器		项目术语规范
+航母与甲板	Catapult Launch	弹射起飞		项目术语规范
+航母与甲板	Arresting Gear	拦阻装置		项目术语规范
+航母与甲板	Arresting Wire	拦阻索		项目术语规范
+航母与甲板	Landing Area	着舰区		项目术语规范
+航母与甲板	Landing Strip	着舰跑道		项目术语规范
+航母与甲板	Elevator	升降机	机库与飞行甲板之间转运舰载机或货物。	项目术语规范
+航母与甲板	Aircraft Elevator	舰载机升降机		项目术语规范
+航母与甲板	Parking Bay	停机位		项目术语规范
+航母与甲板	Repair Bay	维修机位	本作教程要求在机库甲板的闪烁停机位维修。	项目术语规范
+航母与甲板	Launch Point	起飞位		项目术语规范
+航母与甲板	Helicopter Landing Spot	直升机起降点		项目术语规范
+航母与甲板	Tractor	牵引车		项目术语规范
+航母与甲板	Taxi	滑行		项目术语规范
+航母与甲板	Tow	牵引		项目术语规范
+航母与甲板	Deck Handling	甲板调度		项目术语规范
+航母与甲板	Damage Control	损害管制		项目术语规范
+航母与甲板	Firefighting	灭火		项目术语规范
+飞行与保障	Launch	放飞／起飞	放飞是指挥动作，起飞是飞机动作。	项目术语规范
+飞行与保障	Recovery	回收／着舰回收	舰载机返舰着舰的全过程。	项目术语规范
+飞行与保障	Landing	着舰		项目术语规范
+飞行与保障	Takeoff	起飞		项目术语规范
+飞行与保障	Airborne	已升空／空中		项目术语规范
+飞行与保障	Inbound	进场／待着舰	着舰队列指进场，增援简报常译为来舰。	项目术语规范
+飞行与保障	Outbound	待出动／出动	出动队列指待出动，中队轮换简报译为离舰。	项目术语规范
+飞行与保障	Inbound Queue	着舰队列		项目术语规范
+飞行与保障	Outbound Queue	出动队列		项目术语规范
+飞行与保障	Queue	加入队列	按钮用加入队列，名词用队列。	项目术语规范
+飞行与保障	Sortie	架次／出动	按出动次数计为架次。	项目术语规范
+飞行与保障	Scramble	紧急起飞		项目术语规范
+飞行与保障	Approach	进近		项目术语规范
+飞行与保障	Go Around	复飞		项目术语规范
+飞行与保障	Bolter	未挂索复飞	飞机着舰时未挂住拦阻索而复飞。	项目术语规范
+飞行与保障	Wave Off	指令复飞	按指令中止着舰并复飞。	项目术语规范
+飞行与保障	Refueling	加油		项目术语规范
+飞行与保障	Fueling	加油		项目术语规范
+飞行与保障	Arming	挂载武器／装挂弹药	教程中为舰载机装挂武器，短按钮可用挂弹。	项目术语规范
+飞行与保障	Rearming	重新挂弹		项目术语规范
+飞行与保障	Loadout	挂载方案	教程中简称挂载，颜色须与任务相符。	项目术语规范
+飞行与保障	Payload	有效载荷		项目术语规范
+飞行与保障	Maintenance	维护		项目术语规范
+飞行与保障	Repair	维修	受损时维修，突发故障用排除故障。	项目术语规范
+飞行与保障	Malfunction	故障		项目术语规范
+飞行与保障	Wear	损耗		项目术语规范
+飞行与保障	Ready	就绪	READY TO LAND 译为准备着舰。	项目术语规范
+飞行与保障	Turnaround	再次出动准备		项目术语规范
+飞行与保障	Fixed-Wing Aircraft	固定翼飞机		项目术语规范
+飞行与保障	Rotary-Wing Aircraft	旋翼机		项目术语规范
+飞行与保障	Vertical Takeoff	垂直起飞		项目术语规范
+飞行与保障	Vertical Landing	垂直着舰		项目术语规范
+作战任务	Air Search	对空搜索	普通任务描述用对空搜索。独立任务标签用 AIR 对空搜索。	项目术语规范
+作战任务	Surface Search	对海搜索		项目术语规范
+作战任务	Submarine Search	搜潜		项目术语规范
+作战任务	Search Mission	搜索任务		项目术语规范
+作战任务	Intercept Mission	拦截任务	目标决定具体译法，见任务代号。	项目术语规范
+作战任务	Air Interception	对空截击		项目术语规范
+作战任务	Anti-Surface Warfare	反水面作战		项目术语规范
+作战任务	Anti-Submarine Warfare	反潜作战		项目术语规范
+作战任务	Electronic Warfare	电子战		项目术语规范
+作战任务	Early Warning	预警		项目术语规范
+作战任务	Close Air Support	近距空中支援		项目术语规范
+作战任务	Ground Attack	对地攻击		项目术语规范
+作战任务	Amphibious Operations	两栖作战		项目术语规范
+作战任务	Special Operations	特种作战	任务类型，区别于执行任务的特种部队。	项目术语规范
+作战任务	Special Forces	特种部队		项目术语规范
+作战任务	Search and Rescue	搜索救援		项目术语规范
+作战任务	Logistics	后勤保障		项目术语规范
+作战任务	Cargo	货物／物资	卸货时称货物，补给简报用物资。	项目术语规范
+作战任务	Threat	威胁		项目术语规范
+作战任务	Detection	探测		项目术语规范
+作战任务	Radar Lock	雷达锁定		项目术语规范
+作战任务	Missile Site	导弹阵地		项目术语规范
+作战任务	Radar Site	雷达阵地		项目术语规范
+作战任务	Combat Air Patrol	战斗空中巡逻		项目术语规范
+游戏任务代号	AIR	对空	紧凑图标保留原任务代号。	任务对照
+游戏任务代号	SUR	对海	紧凑图标保留原任务代号。	任务对照
+游戏任务代号	SUB	反潜	紧凑图标保留原任务代号。	任务对照
+游戏任务代号	EWA	电子战	指电子战任务，保留 EWA。	任务对照
+游戏任务代号	CAS	近距空中支援	教程中用于攻击岸炮阵地。	任务对照
+游戏任务代号	AMP	两栖作战	教程中用于攻击敌滩头阵地。	任务对照
+游戏任务代号	SPE	特种作战	教程中用于侦察未知地面目标。	任务对照
+游戏任务代号	FLG	后勤运输	游戏原文为 FLEET LOGISTICS。	任务对照
+游戏任务代号	RES	海上救援	游戏原文为 SEA RESCUE。	任务对照
+游戏任务代号	AIR Search	AIR 对空搜索	保留原任务代号，区分搜索与拦截。	任务对照
+游戏任务代号	AIR Intercept	AIR 对空截击	保留原任务代号，区分搜索与拦截。	任务对照
+游戏任务代号	SUR Search	SUR 对海搜索	保留原任务代号，区分搜索与拦截。	任务对照
+游戏任务代号	SUR Intercept	SUR 对海拦截	保留原任务代号，区分搜索与拦截。	任务对照
+游戏任务代号	SUB Search	SUB 搜潜	保留原任务代号，区分搜索与拦截。	任务对照
+游戏任务代号	SUB Intercept	SUB 反潜攻击	保留原任务代号，区分搜索与拦截。	任务对照
+机型与舰艇	F/A-18 Hornet	F/A-18“大黄蜂”		项目术语规范
+机型与舰艇	F/A-18 Super Hornet	F/A-18“超级大黄蜂”	遇到带 E 的改型，保留 E。	项目术语规范
+机型与舰艇	E-2 Hawkeye	E-2“鹰眼”		项目术语规范
+机型与舰艇	S-3 Viking	S-3“北欧海盗”		项目术语规范
+机型与舰艇	A-6 Intruder	A-6“入侵者”	仅适用于明确出现该英文绰号的语境。游戏中的 A6 代号原样保留。	项目术语规范
+机型与舰艇	C-2 Greyhound	C-2“灰狗”		项目术语规范
+机型与舰艇	SH-60 Seahawk	SH-60“海鹰”		项目术语规范
+机型与舰艇	CH-46 Sea Knight	CH-46“海上骑士”	仅作为明确配对时的术语参考。对游戏中的 CH-46 Chinook 另作待审处理。	项目术语规范
+机型与舰艇	V-22 Osprey	V-22“鱼鹰”	南海第 4 关的 V-22 Prowler 另作待审处理。	项目术语规范
+机型与舰艇	AV-8B Harrier II	AV-8B“鹞”II	游戏简报仅写 Harrier 时不添 II。	项目术语规范
+机型与舰艇	USS Ronald Reagan	“罗纳德·里根”号航空母舰		项目术语规范
+机型与舰艇	Nimitz Class	尼米兹级		项目术语规范
+语境辨析	Launch	发射	武器发射	项目术语规范
+语境辨析	Launch	启动	软件启动	项目术语规范
+语境辨析	Recovery	恢复	系统恢复	项目术语规范
+语境辨析	Fire	起火／火灾	甲板事故	项目术语规范
+语境辨析	Fire	灭火	损管操作	项目术语规范
+语境辨析	Fire	开火／射击	武器使用	项目术语规范
+语境辨析	Arm	挂弹	舰载机保障	项目术语规范
+语境辨析	Arm	解除保险	武器状态，须结合控件核实	项目术语规范
+语境辨析	Deck	甲板	飞行甲板或机库甲板	项目术语规范
+语境辨析	Elevator	升降舵	飞机操纵面	项目术语规范
+语境辨析	Stores	机载外挂物／航空军械	航空保障	项目术语规范
+语境辨析	Stores	物资	后勤补给	项目术语规范
+语境辨析	Surface	水面／海面	指海面或水面目标，任务方向用对海。	项目术语规范
+语境辨析	Strike	打击／突击	作战任务	项目术语规范
+语境辨析	Ready	准备完毕／待命	作业或任务状态	项目术语规范
+界面操作	Launch Aircraft	放飞	指挥舰载机起飞	项目术语规范
+界面操作	Land Aircraft	着舰	指挥舰载机着舰	项目术语规范
+界面操作	Refuel	加油		项目术语规范
+界面操作	Move	移动		项目术语规范
+界面操作	Cancel	取消		项目术语规范
+界面操作	Deck Camera	甲板视角		游戏资源与词典
+界面操作	Action Menu	操作菜单	通过长按舰载机调出	游戏资源与词典
+界面操作	Radial Selection	环形菜单选择		游戏资源与词典
+界面操作	Callsigns	呼号		游戏资源与词典
+界面操作	Change Deck	切换甲板		游戏资源与词典
+界面操作	Abort Landing	中止着舰		游戏资源与词典
+界面操作	Unload Ordnance	卸弹	资源中的 UNLOAD ORDINANCE 指同一动作	游戏资源与词典
+界面操作	Repair Malfunction	排除故障	与一般受损维修区分	游戏资源与词典
+界面操作	Ready to Land	准备着舰		游戏资源与词典
+界面操作	Launch Blocked	起飞位受阻		游戏资源与词典
+界面操作	Invalid Launch	不符合放飞条件		游戏资源与词典
+界面操作	Launch Box	出动队列	教程中也称 Outbound Box	游戏资源与词典
+界面操作	Landing Box	着舰队列	固定翼飞机在上半区	游戏资源与词典
+界面操作	Inbound Missions	着舰队列	着舰面板标题	游戏资源与词典
+界面操作	Mission Briefing	任务简报		游戏资源与词典
+界面操作	Campaign	战役		游戏资源与词典
+界面操作	Quick Game	快速游戏		游戏资源与词典
+界面操作	Survival	生存模式		游戏资源与词典
+界面操作	Current Rank	当前军衔		游戏资源与词典
+界面操作	New Rank	晋升军衔		游戏资源与词典
+界面操作	Wave	波次	指来袭批次	游戏资源与词典
+界面操作	Time Accelerator	时间加速		游戏资源与词典
+界面操作	Search Aircraft	搜索机		游戏资源与词典
+界面操作	Cargo Unloading Bay	卸货机位		游戏资源与词典
+界面操作	Cargo Tractor	货运牵引车		游戏资源与词典
+界面操作	Cargo Pallet	货物托盘		游戏资源与词典
+界面操作	Conning Tower	舰岛	点击切换甲板视角	游戏资源与词典
+界面操作	Runway	着舰跑道	每次着舰后须清空	游戏资源与词典
+界面操作	ASP - AIR	ASP 对空	色板中的显示配对，不替换 AIR	游戏资源与词典
+界面操作	ASU - SURFACE	ASU 对海	色板中的显示配对，不替换 SUR	游戏资源与词典
+简报	MISSION	任务	栏目名	游戏资源与词典
+简报	INTEL	情报	栏目名	游戏资源与词典
+简报	LOG	保障	指来舰增援、离舰轮换与物资补给	游戏资源与词典
+简报	Commander	指挥官	教程中对玩家的称呼	游戏资源与词典
+简报	Squadron	中队	舰载机部队	游戏资源与词典
+简报	Carrier Group	航母编队		游戏资源与词典
+简报	Cruiser Battle Group	巡洋舰战斗群		游戏资源与词典
+简报	Surface Battle Group	水面舰艇战斗群		游戏资源与词典
+简报	Battleship	战列舰		游戏资源与词典
+简报	Cruiser	巡洋舰		游戏资源与词典
+简报	Destroyer	驱逐舰		游戏资源与词典
+简报	Fast Attack Craft	攻击快艇		游戏资源与词典
+简报	Submarine	潜艇	作为目标时使用，任务类别用反潜	游戏资源与词典
+简报	Diesel Submarine	柴电潜艇		游戏资源与词典
+简报	Nuclear Submarine	核潜艇		游戏资源与词典
+简报	Long Range Bomber	远程轰炸机		游戏资源与词典
+简报	Coastal Battery	岸炮阵地		游戏资源与词典
+简报	Beach Head	滩头阵地		游戏资源与词典
+简报	Coastal Defenses	岸防设施		游戏资源与词典
+简报	Amphibious Assault	两栖突击		游戏资源与词典
+简报	Amphibious Landing	两栖登陆		游戏资源与词典
+简报	Resupply	补充物资	行动目的	游戏资源与词典
+简报	Marines	海军陆战队		游戏资源与词典
+简报	Surface Threat	水面威胁	搜索具体敌方舰艇时可用水面目标	游戏资源与词典
+装备显示	F/A-18E Super Hornet	F/A-18E“超级大黄蜂”		游戏资源与词典
+装备显示	A/F-18E Super Hornet	A/F-18E“超级大黄蜂”	原文拼写待审	游戏资源与词典
+装备显示	F18	F18	原始型号代号	游戏资源与词典
+装备显示	F18S	F18S	教程注明“超级大黄蜂”	游戏资源与词典
+装备显示	S18	S18	第 4 组教程原文，保留该拼写	游戏资源与词典
+装备显示	E-2C Hawkeye	E-2C“鹰眼”		游戏资源与词典
+装备显示	EC-2 Hawkeye	EC-2“鹰眼”	首次部署原文拼写待审	游戏资源与词典
+装备显示	EA-6B Prowler	EA-6B“徘徊者”		游戏资源与词典
+装备显示	AV-8B Harrier	AV-8B“鹞”		游戏资源与词典
+装备显示	CH-46 Chinook	CH-46 直升机	原文配对待审	游戏资源与词典
+装备显示	V-22 Prowler	V-22	仅保留 V-22，绰号原文待核。	游戏资源与词典
+装备显示	SH-60 Sheahawk	SH-60“海鹰”	北冰洋 2 的原文拼写待审	游戏资源与词典
+装备显示	A6	A6	游戏中的机型代号，保留原拼写。	UnitManager
+装备显示	EC2	EC2	游戏中的机型代号，保留原拼写。	UnitManager
+装备显示	V22	V22	游戏中的机型代号，保留原拼写。	UnitManager
+装备显示	C2	C2	游戏中的机型代号，保留原拼写。	UnitManager
+装备显示	SH-60	SH-60	游戏中的机型代号，保留原拼写。	UnitManager
+装备显示	CH-46	CH-46	游戏中的机型代号，保留原拼写。	UnitManager
+装备显示	AV8B	AV8B	游戏中的机型代号，保留原拼写。	UnitManager
+装备显示	S3	S3	游戏中的机型代号，保留原拼写。	UnitManager
+战役海区	North Atlantic	北大西洋	成就说明中保留缩写 NA	战役与成就资源
+战役海区	South Pacific	南太平洋	成就说明中保留缩写 SP	战役与成就资源
+战役海区	South Atlantic	南大西洋	成就说明中保留缩写 SA	战役与成就资源
+战役海区	Mediterranean	地中海	成就说明中保留缩写 MED	战役与成就资源
+战役海区	Arctic	北冰洋	成就说明中保留缩写 ARC	战役与成就资源
+战役海区	Indian	印度洋	成就说明中保留缩写 IND	战役与成就资源
+战役海区	South China	南海	成就说明中保留缩写 SC	战役与成就资源
+战役海区	North Pacific	北太平洋	成就说明中保留缩写 NP	战役与成就资源
+游戏军衔	Seaman Recruit	三等水兵	E-1 / SR	GameManager
+游戏军衔	Seaman Apprentice	二等水兵	E-2 / SA	GameManager
+游戏军衔	Seaman	一等水兵	E-3 / SN	GameManager
+游戏军衔	Petty Officer 3rd Class	三等军士	E-4 / PO3	GameManager
+游戏军衔	Petty Officer 2nd Class	二等军士	E-5 / PO2	GameManager
+游戏军衔	Petty Officer 1st Class	一等军士	E-6 / PO1	GameManager
+游戏军衔	Chief Petty Officer	军士长	E-7 / CPO	GameManager
+游戏军衔	Senior Chief Petty Officer	高级军士长	E-8 / SCPO	GameManager
+游戏军衔	Master Chief Petty Officer	一级军士长	E-9 / MCPO	GameManager
+游戏军衔	Fleet/Commander Master Chief Petty Officer	舰队／司令部一级军士长	E-9	GameManager
+游戏军衔	Master Chief Petty Officer of the Navy	海军总军士长	E-9 Special / MCPON	GameManager
+游戏军衔	Chief Warrant Officer 2	二级准尉	W-2 / CWO2	GameManager
+游戏军衔	Chief Warrant Officer 3	三级准尉	W-3 / CWO3	GameManager
+游戏军衔	Chief Warrant Officer 4	四级准尉	W-4 / CWO4	GameManager
+游戏军衔	Chief Warrant Officer 5	五级准尉	W-5 / CWO5	GameManager
+游戏军衔	Ensign	海军少尉	O-1 / ENS	GameManager
+游戏军衔	Lieutenant Junior Grade	海军中尉	O-2 / LTJG	GameManager
+游戏军衔	Lieutenant	海军上尉	O-3 / LT，亦用作难度名称	GameManager
+游戏军衔	Lieutenant Commander	海军少校	O-4 / LCDR	GameManager
+游戏军衔	Commander	海军中校	O-5 / CDR，指军衔	GameManager
+游戏军衔	Captain	海军上校	O-6 / CAPT，亦用作难度名称	GameManager
+游戏军衔	Rear Admiral (Lower Half)	海军准将	O-7 / RDML	GameManager
+游戏军衔	Rear Admiral (Upper Half)	海军少将	O-8 / RADM	GameManager
+游戏军衔	Vice Admiral	海军中将	O-9 / VADM	GameManager
+游戏军衔	Admiral Chief of Naval Ops	海军上将（海军作战部长）	O-10 / ADM	GameManager
+游戏军衔	Fleet Admiral	海军五星上将	O-11 Special / FADM	GameManager
+难度名称	Admiral	海军上将	快速游戏和生存模式	QuickGameModeTemplate
+游戏勋奖	Air Medal	航空奖章	仅供游戏内显示层使用	成就资源 472
+游戏勋奖	Distinguished Flying Cross	优异飞行十字勋章	仅供游戏内显示层使用	成就资源 473
+游戏勋奖	Joint Service Achievement Medal	联合军种成就奖章	仅供游戏内显示层使用	成就资源 474
+游戏勋奖	Good Conduct Medal	优良品行奖章	仅供游戏内显示层使用	成就资源 475
+游戏勋奖	Navy Arctic Service Ribbon	海军北极服役勋表	仅供游戏内显示层使用	成就资源 476
+游戏勋奖	Defense Distinguished Service Medal	国防杰出服役勋章	仅供游戏内显示层使用	成就资源 477
+游戏勋奖	Navy Cross	海军十字勋章	仅供游戏内显示层使用	成就资源 478
+游戏勋奖	Navy Fleet Marine Force Ribbon	海军舰队陆战队服役勋表	仅供游戏内显示层使用	成就资源 479
+游戏勋奖	Combat Action Ribbon	战斗行动勋表	仅供游戏内显示层使用	成就资源 480
+游戏勋奖	Presidential Unit Citation	总统部队嘉奖	仅供游戏内显示层使用	成就资源 481
+游戏勋奖	Navy Unit Commendation	海军部队嘉奖	仅供游戏内显示层使用	成就资源 482
+游戏勋奖	Purple Heart	紫心勋章	仅供游戏内显示层使用	成就资源 483
+游戏勋奖	Navy Recruit Training Service Medal	海军新兵训练服役奖章	仅供游戏内显示层使用	成就资源 484
+游戏勋奖	Legion Of Merit	功绩勋章	仅供游戏内显示层使用	成就资源 485
+游戏勋奖	Joint Service Commendation Medal	联合军种嘉奖奖章	仅供游戏内显示层使用	成就资源 486
+游戏勋奖	Sea Service Deployment Ribbon	海上部署服役勋表	仅供游戏内显示层使用	成就资源 487
+游戏勋奖	NATO Medal	北约奖章	仅供游戏内显示层使用	成就资源 488
+游戏勋奖	Navy E Ribbon	海军战斗效能 E 字勋表	仅供游戏内显示层使用	成就资源 489
+游戏勋奖	Navy Expeditionary Medal	海军远征奖章	仅供游戏内显示层使用	成就资源 490
+游戏勋奖	Navy And Marine Corps Commendation Medal	海军和海军陆战队嘉奖奖章	仅供游戏内显示层使用	成就资源 491
+游戏勋奖	Navy/Marine Corps Medal	海军和海军陆战队奖章	仅供游戏内显示层使用	成就资源 492
+游戏勋奖	Bronze Star	铜星勋章	仅供游戏内显示层使用	成就资源 493
+游戏勋奖	Defense Superior Service Medal	国防优异服役勋章	仅供游戏内显示层使用	成就资源 494
+游戏勋奖	Antarctica Service Medal	南极服役奖章	仅供游戏内显示层使用	成就资源 495
+游戏勋奖	GWOT Service Medal	全球反恐战争服役奖章	仅供游戏内显示层使用	成就资源 496
+游戏勋奖	National Defense Service Medal	国防服役奖章	仅供游戏内显示层使用	成就资源 497
+游戏勋奖	Navy and Marine Corps Achievement Medal	海军和海军陆战队成就奖章	仅供游戏内显示层使用	成就资源 498
+游戏勋奖	Meritorious Service Medal	功勋服役奖章	仅供游戏内显示层使用	成就资源 499
+游戏勋奖	Defense Meritorious Service Medal	国防功勋服役奖章	仅供游戏内显示层使用	成就资源 500
+游戏勋奖	Distinguished Service Medal	杰出服役勋章	仅供游戏内显示层使用	成就资源 501
+游戏勋奖	Medal Of Honor	荣誉勋章	仅供游戏内显示层使用	成就资源 502
+游戏勋奖	Meritorious Unit Commendation	部队功绩嘉奖	仅供游戏内显示层使用	成就资源 503
+游戏勋奖	Silver Star	银星勋章	仅供游戏内显示层使用	成就资源 504
